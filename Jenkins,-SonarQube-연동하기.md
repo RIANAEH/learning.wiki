@@ -38,6 +38,9 @@ Administration > Marketplace에서 [Community Branch Plugin](https://github.com/
 
 <img width="1235" alt="image" src="https://user-images.githubusercontent.com/45311765/184095147-229b4a6a-59b1-4ef1-9597-bedbd4b1e7ff.png">
 
+<img width="1116" alt="image" src="https://user-images.githubusercontent.com/45311765/184108628-26c5112c-d3e0-413c-98b8-ee2ff7972431.png">
+
+
 - https://mangkyu.tistory.com/229
 - https://docs.sonarqube.org/8.5/analysis/pr-decoration/
 
